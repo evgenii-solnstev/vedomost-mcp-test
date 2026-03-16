@@ -1,0 +1,138 @@
+/* Сайдбар: лого и меню сверху, профиль и уведомления привязаны к низу */
+
+.tasks-sider.ant-layout-sider {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.tasks-sider .ant-layout-sider-children {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.tasks-sider__logo {
+  padding: 24px 16px 16px;
+  font-weight: 600;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.88);
+  flex-shrink: 0;
+}
+
+.tasks-sider__menu {
+  flex: 1;
+  min-height: 0;
+  border-right: none !important;
+}
+
+.tasks-sider__bottom {
+  margin-top: auto;
+  flex-shrink: 0;
+  border-top: 1px solid #f0f0f0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tasks-sider__user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.tasks-sider__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  background: #722ED1;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.tasks-sider__user-name {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.tasks-sider__notify {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  width: 100%;
+  justify-content: flex-start;
+}
+
+/* Контент: сетка 12 колонок, листинг в 10 колонках по центру */
+
+.tasks-content-wrap.ant-layout-content {
+  padding: 24px;
+  background: #fafafa;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 0;
+  min-height: 0;
+}
+
+.tasks-content-inner {
+  grid-column: 2 / 12;
+  min-width: 0;
+}
+
+/* Заголовок: Задания + кнопка Создать */
+.tasks-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+/* Блок фильтров по макету */
+.tasks-filters {
+  margin-bottom: 16px;
+}
+
+.tasks-filters-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tasks-filters-row-1 {
+  margin-bottom: 12px;
+}
+
+.tasks-filter-search {
+  width: 320px;
+}
+
+.tasks-filter-select {
+  width: 180px;
+}
+
+.tasks-filters-row-2 {
+  align-items: center;
+  gap: 16px;
+}
+
+.tasks-filter-segmented {
+  flex-shrink: 0;
+}
+
+.tasks-filter-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tasks-filter-reset {
+  padding: 0;
+}

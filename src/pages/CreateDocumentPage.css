@@ -1,0 +1,94 @@
+/* Страница создания документа — стили по аналогии с create.html */
+
+/* Основной контент */
+.create-doc-content.ant-layout-content {
+  background: #fafafa;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+/* Центральная колонка (max-width как в create.html) */
+.create-doc-main {
+  max-width: 714px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Шапка */
+.create-doc-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 24px;
+}
+
+.create-doc-title {
+  margin: 0 !important;
+  font-size: 20px;
+  line-height: 1.35;
+  margin-top: 8px !important;
+}
+
+.create-doc-subtitle {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+/* Карточки формы — вертикально, как в create.html .cards */
+.create-doc-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.create-doc-card.ant-card {
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+  background: #fff;
+}
+
+.create-doc-card .ant-card-body {
+  padding: 20px;
+}
+
+.create-doc-card-head {
+  margin-bottom: 16px;
+}
+
+.create-doc-card-head .ant-typography {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Строка с загруженным файлом */
+.create-doc-file-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.create-doc-file-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: #fff2f0;
+  border: 1px solid #ffccc7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Кнопки действий — как в create.html .form__actions */
+.create-doc-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

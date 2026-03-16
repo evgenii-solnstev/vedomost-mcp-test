@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Создание задания — Тест-платформа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar__logo">Тест-платформа</div>
+      <nav class="sidebar__nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav-item">Общее</a>
+        <a href="#" class="nav-item">Приглашения</a>
+        <a href="#" class="nav-item">Исполнители</a>
+        <a href="index.html" class="nav-item nav-item--active">Задания</a>
+        <a href="#" class="nav-item">Договоры</a>
+        <a href="#" class="nav-item">Справочники</a>
+        <a href="#" class="nav-item">Помощь</a>
+      </nav>
+      <div class="sidebar__user">
+        <div class="avatar" aria-hidden="true">ЕС</div>
+        <span class="sidebar__user-name">Солнцев Евгений</span>
+      </div>
+      <a href="#" class="sidebar__notify">Уведомления</a>
+    </aside>
+
+    <div class="main-wrap main-wrap--form">
+      <main class="main main--form">
+        <div class="page-header">
+          <a href="index.html" class="back-link" aria-label="Назад">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Назад
+          </a>
+          <h1 class="page-title">Создание задания</h1>
+        </div>
+
+        <form class="form" id="create-form" action="#" method="post" novalidate>
+          <div class="cards">
+            <section class="card">
+              <div class="card__body">
+                <div class="form-block">
+                  <label class="input-wrap">
+                    <span class="input-wrap__inner">
+                      <input type="text" name="title" placeholder="Название задания" class="input input--lg" id="title">
+                      <span class="input-wrap__suffix" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M8 7v3M8 5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                      </span>
+                    </span>
+                  </label>
+                </div>
+                <div class="form-block form-block--row">
+                  <div class="date-row">
+                    <label class="input-wrap input-wrap--date">
+                      <span class="input-wrap__inner">
+                        <input type="text" name="dateFrom" placeholder="С 03.10.2025" class="input input--lg" readonly>
+                        <span class="input-wrap__suffix"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="3" width="14" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 7h14M6 1v3M12 1v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                      </span>
+                    </label>
+                    <label class="input-wrap input-wrap--date">
+                      <span class="input-wrap__inner">
+                        <input type="text" name="dateTo" placeholder="До 04.10.2025" class="input input--lg" readonly>
+                        <span class="input-wrap__suffix"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="3" width="14" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 7h14M6 1v3M12 1v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                      </span>
+                    </label>
+                  </div>
+                  <a href="#" class="link-time">Указать время</a>
+                </div>
+                <div class="form-block form-block--switches">
+                  <label class="switch-row">
+                    <input type="checkbox" name="comment" class="switch" id="comment">
+                    <span class="switch__track"></span>
+                    <span class="switch__label">Комментарий</span>
+                  </label>
+                  <label class="switch-row">
+                    <input type="checkbox" name="address" class="switch" id="address">
+                    <span class="switch__track"></span>
+                    <span class="switch__label">Адрес</span>
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <section class="card">
+              <header class="card__head">Услуги</header>
+              <div class="card__body card__body--pad">
+                <p class="card__hint">Добавьте услуги, которые нужно оказать исполнителю</p>
+                <div class="card__actions">
+                  <button type="button" class="btn btn--default">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    Новая услуга
+                  </button>
+                  <button type="button" class="btn btn--default">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M5 6h6M5 8h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    Из справочника
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <section class="card">
+              <header class="card__head">Выберите исполнителя</header>
+              <div class="card__body">
+                <div class="select-wrap">
+                  <select name="executor" class="input input--lg input--select" id="executor">
+                    <option value="">Исполнитель</option>
+                  </select>
+                  <span class="select-wrap__icon" aria-hidden="true">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card__body">
+                <label class="switch-row switch-row--stack">
+                  <input type="checkbox" name="internalComment" class="switch" id="internalComment">
+                  <span class="switch__track"></span>
+                  <span class="switch__text">
+                    <span class="switch__label">Добавить комментарий для внутреннего использования</span>
+                    <span class="switch__hint">Исполнитель не увидит комментарий</span>
+                  </span>
+                </label>
+              </div>
+            </section>
+          </div>
+
+          <div class="form__actions">
+            <button type="submit" class="btn btn--primary btn--lg" id="btn-submit" disabled>Создать и отправить задание</button>
+            <button type="button" class="btn btn--default btn--lg">Сохранить как черновик</button>
+            <button type="button" class="btn btn--text btn--lg" id="btn-cancel">Отмена</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

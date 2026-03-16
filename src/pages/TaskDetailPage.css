@@ -1,0 +1,627 @@
+/* Детальная страница задания */
+
+/* Фон страницы белый */
+.task-detail-content.ant-layout-content {
+  background: #fff;
+}
+
+.task-detail-content .task-detail-inner {
+  max-width: 900px;
+}
+
+/* ——— Шапка ——— */
+.task-detail-header {
+  margin-bottom: 24px;
+}
+
+.task-detail-header__row1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.task-detail-back {
+  padding-left: 0;
+}
+
+.task-detail-copy {
+  flex-shrink: 0;
+}
+
+.task-detail-header__row2 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.task-detail-header__left {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-detail-status-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.task-detail-status-tag {
+  margin: 0;
+  padding: 2px 8px;
+  min-height: 22px;
+  line-height: 18px;
+  background: rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f0f0;
+  border-radius: 4px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.task-detail-contextual-tag {
+  margin: 0;
+  padding: 2px 8px;
+  min-height: 22px;
+  line-height: 18px;
+  background: #fffbe6;
+  border: 1px solid #ffe58f;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #ad6800;
+}
+
+.task-detail-title {
+  margin: 0 !important;
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.task-detail-header__right {
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.task-detail-header__right .task-detail-price {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.task-detail-header__right .task-detail-services-count {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.45);
+  margin-top: 2px;
+}
+
+.task-detail-marketplace {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.task-detail-header__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.task-detail-tabs {
+  margin-bottom: 24px;
+}
+
+.task-detail-tabs .ant-tabs-nav {
+  margin-bottom: 0;
+}
+
+/* ——— Сетка: левая колонка 564px, отступ 24px, правая 312px ——— */
+.task-detail-body {
+  margin-top: 0;
+}
+
+.task-detail-grid {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.task-detail-main {
+  width: 564px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-detail-sidebar {
+  width: 312px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Карточки с серым фоном (Описание, Когда/Где, Услуги) */
+.task-detail-card.ant-card {
+  border-radius: 12px;
+}
+
+.task-detail-card .ant-card-body {
+  padding: 16px;
+}
+
+.task-detail-card-grey.ant-card {
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+}
+
+.task-detail-card-title {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.task-detail-description {
+  font-size: 14px;
+  line-height: 1.57;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+/* Когда/Где — подблоки рядом по горизонтали */
+.task-detail-when-where {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.task-detail-when-where__item {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-detail-when-where__item > div {
+  margin-top: 4px;
+}
+
+.task-detail-services {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-detail-service-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+}
+
+.task-detail-service-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.task-detail-service-content .ant-typography {
+  font-size: 14px;
+}
+
+.task-detail-service-price {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.task-detail-service-num {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #722ED1;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-detail-card-executor.ant-card {
+  border: 1px solid #f0f0f0;
+  background: #fff;
+}
+
+.task-detail-card-executor--searching.ant-card {
+  border: 1px dashed #ffe58f;
+  background: #fffbe6;
+}
+
+.task-detail-executor-avatar--yellow {
+  background: #ffe58f !important;
+  color: #ad6800 !important;
+}
+
+.task-detail-executor-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-detail-executor-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.task-detail-executor-name {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.task-detail-doc-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-detail-placeholder {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ——— Таб «Отклики» ——— */
+.task-detail-responses-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.task-detail-responses-title {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.task-detail-responses-subtitle-text {
+  font-size: 12px;
+}
+
+.task-detail-responses-empty {
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+}
+
+.task-detail-responses-empty-inner {
+  padding: 24px 0;
+  text-align: center;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+/* Контейнер: список слева + детали справа в одной рамке */
+.task-detail-responses-container {
+  display: flex;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.task-detail-responses-left {
+  flex-shrink: 0;
+  width: 312px;
+  border-right: 1px solid #f0f0f0;
+  overflow-y: auto;
+}
+
+.task-detail-responses-right {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 32px 32px;
+}
+
+.task-detail-responses-right-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Строки списка исполнителей (левая колонка) */
+.task-detail-response-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  transition: background 0.2s;
+}
+
+.task-detail-response-row:last-child {
+  border-bottom: none;
+}
+
+.task-detail-response-row:hover {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.task-detail-response-row--selected {
+  background: #f6f0ff;
+}
+
+.task-detail-response-avatar {
+  flex-shrink: 0;
+}
+
+.task-detail-response-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.task-detail-response-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+/* Таблица атрибутов (правая колонка) */
+.task-detail-responses-attrs {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-detail-responses-attr-row {
+  display: flex;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 16px;
+  min-height: 40px;
+}
+
+.task-detail-responses-attr-label {
+  flex-shrink: 0;
+  width: 140px;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.task-detail-responses-attr-value {
+  flex: 1;
+  font-size: 14px;
+  line-height: 22px;
+  color: rgba(0, 0, 0, 0.88);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.task-detail-response-profile {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.task-detail-response-submit-wrap {
+  padding-top: 16px;
+}
+
+.task-detail-response-submit {
+  /* Hug — не block, по левому краю */
+}
+
+/* ——— Таб «Комментарии» ——— */
+.task-detail-comments-body {
+  max-width: 714px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Блок ввода */
+.task-comments-input-block {
+  background: #f5f5f5;
+  border-radius: 12px;
+  padding: 20px 16px 20px 20px;
+}
+
+.task-comments-input-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.task-comments-input-area {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.task-comments-textarea {
+  flex: 1;
+  min-width: 0;
+  resize: none;
+}
+
+.task-comments-textarea.ant-input-affix-wrapper,
+.task-comments-textarea.ant-input {
+  border-radius: 6px;
+}
+
+.task-comments-send-btn {
+  flex-shrink: 0;
+}
+
+/* Лента комментариев */
+.task-comments-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Карточка комментария */
+.task-comments-card {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  padding: 20px 16px 20px 20px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.task-comments-card--entering {
+  animation: commentSlideIn 0.3s ease forwards;
+}
+
+@keyframes commentSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.task-comments-card-inner {
+  display: flex;
+  gap: 12px;
+}
+
+.task-comments-avatar-wrap {
+  flex-shrink: 0;
+  padding-top: 4px;
+}
+
+.task-comments-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.task-comments-meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 2px;
+}
+
+.task-comments-author {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #000;
+}
+
+.task-comments-date {
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.task-comments-text {
+  font-size: 12px;
+  line-height: 20px;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.task-comments-actions {
+  flex-shrink: 0;
+}
+
+/* ——— Таб «История» ——— */
+.task-detail-history-body {
+  max-width: 531px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.task-history-timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-history-item {
+  display: flex;
+  gap: 16px;
+}
+
+.task-history-tail-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 3px;
+  flex-shrink: 0;
+}
+
+.task-history-tail {
+  width: 2px;
+  flex: 1;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.task-history-tail--top {
+  min-height: 4px;
+}
+
+.task-history-tail--bottom {
+  min-height: 4px;
+}
+
+.task-history-children {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 20px;
+  flex: 1;
+  min-width: 0;
+}
+
+.task-history-children--last {
+  padding-bottom: 0;
+}
+
+.task-history-text {
+  font-size: 14px;
+  line-height: 22px;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.task-history-date {
+  font-size: 12px;
+  line-height: 20px;
+  color: rgba(0, 0, 0, 0.45);
+}

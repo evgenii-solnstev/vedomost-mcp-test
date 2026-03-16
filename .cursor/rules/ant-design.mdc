@@ -1,0 +1,22 @@
+---
+description: Использовать Ant Design 5.x для UI-компонентов
+alwaysApply: true
+---
+
+# Ant Design Rules
+
+Всегда используй компоненты из библиотеки `antd` версии 5.x.
+Документация: https://ant.design/components/overview
+
+## Ключевые компоненты
+- Форма: Form, Input, Select, DatePicker, Checkbox, Radio
+- Навигация: Menu, Breadcrumb, Tabs, Pagination
+- Данные: Table, List, Tree, Tag
+- Обратная связь: Modal, Drawer, Message, Notification
+- Кнопки: Button (type: primary|default|dashed|text|link)
+
+## Правила
+- Всегда проверяй пропсы перед использованием
+- Используй Typography для текста, Space для отступов
+- Тема через ConfigProvider
+- Иконки только из @ant-design/icons

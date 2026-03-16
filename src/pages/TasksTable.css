@@ -1,0 +1,363 @@
+/* Таблица заданий — кастомные table-cell по макету Figma (Новый UI листинга) */
+
+.tasks-page-table.ant-table-wrapper {
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tasks-page-table .ant-table {
+  font-size: 14px;
+}
+
+.tasks-page-table .ant-table-thead > tr > th,
+.tasks-page-table .ant-table-tbody > tr > td {
+  vertical-align: top;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.tasks-page-table .ant-table-thead > tr > th {
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.45);
+  background: #fafafa;
+}
+
+.tasks-page-table .ant-table-thead .tasks-table-col-status {
+  padding: 24px 16px;
+}
+.tasks-page-table .ant-table-thead .tasks-table-col-content {
+  padding: 24px 16px;
+}
+.tasks-page-table .ant-table-thead .tasks-table-col-user-actions {
+  padding: 24px 16px 24px 8px;
+  vertical-align: middle;
+}
+
+/* Строка таблицы: состояние по статусу (Task-table line) */
+.tasks-table-row {
+  transition: background 0.2s;
+}
+.tasks-table-row--draft { }
+.tasks-table-row--in_progress { }
+.tasks-table-row--done { }
+.tasks-table-row--problems { }
+.tasks-table-row--archive { }
+
+.tasks-page-table .ant-table-tbody > tr:last-child > td {
+  border-bottom: none;
+}
+
+.tasks-page-table .ant-table-tbody > tr:hover > td {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+/* ——— Колонка 1: Task Table cell/Status (37092:68128) ——— */
+.tasks-page-table .ant-table-cell.tasks-table-col-status {
+  width: 140px;
+  padding: 24px 16px;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.task-cell-status-component {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.task-cell-status {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.task-tag-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  min-height: 22px;
+  height: 22px;
+  margin: 0;
+  background: rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f0f0;
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 20px;
+  color: rgba(0, 0, 0, 0.88);
+  white-space: nowrap;
+}
+
+.task-tag-status-with-icon .ant-tag-icon {
+  margin-right: 0;
+}
+
+.task-tag-status-icon {
+  font-size: 12px;
+  color: inherit;
+  flex-shrink: 0;
+}
+
+.task-tag-status-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Нейтральный фон/бордер по макету; цвет только для иконки */
+.task-tag-status.ant-tag {
+  background: rgba(0, 0, 0, 0.02) !important;
+  border-color: #f0f0f0 !important;
+  color: rgba(0, 0, 0, 0.88) !important;
+}
+
+.task-tag-status.ant-tag-processing .task-tag-status-icon { color: #1677ff; }
+.task-tag-status.ant-tag-success .task-tag-status-icon { color: #52c41a; }
+.task-tag-status.ant-tag-warning .task-tag-status-icon { color: #fa8c16; }
+
+/* ——— Колонка 2: Task Table cell (37049:101768) + bottom panel (37045:98403) ——— */
+.tasks-page-table .ant-table-cell.tasks-table-col-content {
+  min-width: 280px;
+  padding: 24px 16px;
+  vertical-align: middle;
+}
+
+.task-cell-content-component {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: stretch;
+}
+
+.task-cell-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-self: stretch;
+}
+
+.task-cell-content-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.task-cell-meta {
+  font-size: 12px;
+  line-height: 1.67;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.task-cell-title {
+  font-size: 14px;
+  line-height: 1.57;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.task-cell-title-link {
+  all: unset;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.task-cell-title-link:hover {
+  color: #722ED1;
+}
+
+/* Bottom panel: стоимость, даты, контекстные теги/кнопки (States. Task table cell bottom panel) */
+.task-cell-bottom-panel {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px 0 0;
+}
+
+.task-cell-bottom-panel--predlozheno-choose .task-tag-contextual-yellow {
+  margin: 0;
+}
+
+.task-cell-bottom-panel--in-progress-warn {
+  border-left: 2px solid #faad14;
+  padding-left: 8px;
+}
+
+.task-cell-bottom-panel--in-progress-critical {
+  border-left: 2px solid #ff4d4f;
+  padding-left: 8px;
+}
+
+.task-cell-tags {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.task-tag-basic {
+  padding: 1px 8px;
+  gap: 4px;
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 1.67;
+  color: rgba(0, 0, 0, 0.88);
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.task-tag-basic.task-tag-bordered {
+  border: 1px solid #f0f0f0;
+}
+
+.task-tag-basic strong,
+.task-cell-tags .task-tag-basic:first-child {
+  font-weight: 600;
+}
+
+/* Контекстные жёлтые теги (Акт не создан, Не оплачено, Выберите исполнителя) */
+.task-tag-contextual {
+  margin: 0;
+}
+
+.task-tag-contextual-yellow {
+  padding: 1px 8px !important;
+  font-size: 12px !important;
+  line-height: 1.67 !important;
+  background: #fffbe6 !important;
+  border: 1px solid #ffe58f !important;
+  border-radius: 4px !important;
+  color: #ad6800 !important;
+}
+
+/* Кнопка dashed «Акт №…» в строке тегов */
+.task-cell-act-btn {
+  padding: 0 8px !important;
+  height: 22px !important;
+  font-size: 12px !important;
+  line-height: 20px !important;
+  border-radius: 4px !important;
+  color: #ad6800 !important;
+  border-color: #ffe58f !important;
+}
+
+.task-cell-act-btn:hover {
+  color: #d48806 !important;
+  border-color: #ffd666 !important;
+}
+
+.task-cell-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 0;
+}
+
+.task-cell-action-btn {
+  padding: 0 4px;
+  height: auto;
+  font-size: 12px;
+  line-height: 1.67;
+}
+
+/* ——— Колонка 3: Table cell user+actions (37092:208998) — 2 ячейки внутри ——— */
+.tasks-page-table .ant-table-cell.tasks-table-col-user-actions {
+  width: 320px;
+  padding: 24px 16px 24px 8px;
+  vertical-align: middle;
+}
+
+.task-cell-user-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  align-self: stretch;
+  min-height: 32px;
+}
+
+.task-cell-user {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+.task-cell-actions-cell {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.task-cell-executor {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  align-self: stretch;
+  min-height: 32px;
+}
+
+.task-cell-executor-avatar {
+  flex-shrink: 0;
+  border-radius: 6px;
+}
+
+/* Аватар с жёлтым фоном в состоянии «Есть отклики» */
+.task-cell-executor-avatar--responses {
+  background: #fffbe6 !important;
+  border: 1px solid #ffe58f;
+  color: #ad6800;
+}
+
+.task-cell-executor-avatar--responses .anticon {
+  color: #ad6800;
+}
+
+.task-cell-executor-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.task-cell-executor-name {
+  font-size: 14px;
+  line-height: 1.57;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.task-cell-executor-phone {
+  font-size: 12px;
+  line-height: 1.67;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+/* Состояния ячейки Исполнитель (User status в макете) */
+.task-cell-user--none .task-cell-executor-name {
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.task-cell-user--responses .task-cell-executor-name {
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.task-cell-user--pending .task-cell-executor-name {
+  color: rgba(0, 0, 0, 0.65);
+  font-style: italic;
+}
+
+.task-cell-user--selected .task-cell-executor-name {
+  color: rgba(0, 0, 0, 0.88);
+}
